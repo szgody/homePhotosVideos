@@ -9,7 +9,7 @@
     "check": "node scripts/check-structure.js && node scripts/check-ffmpeg.js"
   },
   "dependencies": {
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^5.7.3"
   },
   "devDependencies": {
